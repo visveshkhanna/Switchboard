@@ -12,10 +12,10 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.8",
+    "@hono/node-server": "^2.1.11",
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@switchboard/shared": "workspace:*",
-    "hono": "^4.13.18",
+    "hono": "^4.13.23",
     "jsonc-parser": "^3.3.1",
     "quickjs-emscripten": "^0.32.0",
     "smol-toml": "^1.9.1",
